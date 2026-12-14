@@ -29,7 +29,7 @@ const About = () => {
             About <span className="gradient-text">Me</span>
           </h2>
           <p className="text-xl text-light/60 max-w-3xl mx-auto fade-in">
-            Passionate Frontend Developer specializing in React.js ecosystem
+            Frontend Developer specializing in Next.js, React.js &amp; modern web experiences
           </p>
         </div>
 
@@ -65,7 +65,7 @@ const About = () => {
                 </div>
                 <div className="flex items-center gap-3">
                   <FaGraduationCap className="text-accent" />
-                  <span>Final Year CSIT Student</span>
+                  <span>B.Sc. CSIT Graduate · Tribhuvan University (GPA 3.5/4.0)</span>
                 </div>
               </div>
             </div>
@@ -74,23 +74,42 @@ const About = () => {
           {/* Right Column - Info */}
           <div className="space-y-6">
             <h3 className="text-3xl font-bold mb-4">
-              Frontend Developer & React Specialist
+              Frontend Developer | Next.js &amp; React Specialist
             </h3>
             
-            <p className="text-light/80 text-lg">
-              Frontend developer specializing in the modern React.js ecosystem, with strong experience building scalable and responsive web applications. Skilled in creating performant user interfaces with a focus on user experience, clean architecture, and maintainable code. Seeking an internship to contribute to real-world projects and grow in an agile development environment.
-
+            <p className="text-light/80 text-lg leading-relaxed">
+              Frontend developer focused on Next.js and React, helping clients turn designs and ideas into fast, responsive, production-ready websites and web apps. Backed by hands-on MERN stack (MongoDB, Express, React, Node.js) experience, I deliver clean component architecture, polished UI with modern animations, and reliable performance — from single landing pages to full-stack applications.
             </p>
 
-            <p className="text-light/80 text-lg">
-              Seeking internship to contribute innovative solutions while accelerating professional growth in agile development environments.
+            <p className="text-light/80 text-lg leading-relaxed">
+              Beyond web engineering, I self-learn AI workflow automation with n8n, actively explore cybersecurity labs on{' '}
+              <a
+                href="https://tryhackme.com/p/smritikc1"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-accent hover:underline font-medium"
+              >
+                TryHackMe
+              </a>
+              , and have worked with NHPC as a Biometric Test Taker &amp; Invigilator.
             </p>
 
             {/* Tech Highlights */}
             <div className="pt-4">
               <h4 className="text-xl font-bold mb-4 gradient-text">Tech Highlights</h4>
               <div className="flex flex-wrap gap-3">
-                {['React.js', 'TypeScript', 'Tailwind CSS', 'GSAP', 'Vite', 'REST APIs', 'Git/GitHub', 'Figma'].map((tech, index) => (
+                {[
+                  'Next.js',
+                  'React.js',
+                  'TypeScript',
+                  'Tailwind CSS',
+                  'GSAP & Modern UI',
+                  'Node.js & Express',
+                  'MongoDB',
+                  'n8n AI Automation',
+                  'Cybersecurity (TryHackMe)',
+                  'Figma'
+                ].map((tech, index) => (
                   <span
                     key={index}
                     className="skill-pill"
@@ -104,20 +123,20 @@ const About = () => {
             {/* Quick Stats */}
             <div className="grid grid-cols-2 gap-4 pt-4">
               <div className="glass-effect p-4 rounded-2xl text-center">
-                <div className="text-2xl font-bold gradient-text mb-1">∞</div>
-                <div className="text-sm text-light/70">Passion for Coding</div>
-              </div>
-              <div className="glass-effect p-4 rounded-2xl text-center">
-                <div className="text-2xl font-bold gradient-text mb-1">20+</div>
-                <div className="text-sm text-light/70">Projects</div>
+                <div className="text-2xl font-bold gradient-text mb-1">5+</div>
+                <div className="text-sm text-light/70">Live Client Sites</div>
               </div>
               <div className="glass-effect p-4 rounded-2xl text-center">
                 <div className="text-2xl font-bold gradient-text mb-1">90+</div>
                 <div className="text-sm text-light/70">Lighthouse Score</div>
               </div>
               <div className="glass-effect p-4 rounded-2xl text-center">
+                <div className="text-2xl font-bold gradient-text mb-1">10+</div>
+                <div className="text-sm text-light/70">Public Repos</div>
+              </div>
+              <div className="glass-effect p-4 rounded-2xl text-center">
                 <div className="text-2xl font-bold gradient-text mb-1">IELTS 7.0</div>
-                <div className="text-sm text-light/70">C1 English</div>
+                <div className="text-sm text-light/70">C1 Advanced English</div>
               </div>
             </div>
 

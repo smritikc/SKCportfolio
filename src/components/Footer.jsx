@@ -15,7 +15,7 @@ const Footer = () => {
             </div>
             <div>
               <h3 className="text-xl font-bold">Smriti K.C</h3>
-              <p className="text-light/60 text-sm">Frontend Developer</p>
+              <p className="text-light/60 text-sm">Frontend Developer · Next.js &amp; React Specialist</p>
             </div>
           </div>
 
@@ -72,7 +72,11 @@ const Footer = () => {
               <span className="text-sm">Animation</span>
             </div>
             <div className="flex items-center gap-2 px-3 py-1.5 bg-accent/10 rounded-full">
-              <span className="text-accent"><a href="https://vite.dev/">Vite</a></span>
+              <span className="text-accent"><a href="https://nextjs.org/" target="_blank" rel="noopener noreferrer">Next</a></span>
+              <span className="text-sm">Next.js</span>
+            </div>
+            <div className="flex items-center gap-2 px-3 py-1.5 bg-accent/10 rounded-full">
+              <span className="text-accent"><a href="https://vite.dev/" target="_blank" rel="noopener noreferrer">Vite</a></span>
               <span className="text-sm">Build Tool</span>
             </div>
           </div>
