@@ -13,7 +13,8 @@ import {
   FaEnvelope,
   FaPhone,
   FaMapMarkerAlt,
-  FaExclamationCircle
+  FaExclamationCircle,
+  FaShieldAlt
 } from 'react-icons/fa'
 
 gsap.registerPlugin(ScrollTrigger)
@@ -424,8 +425,28 @@ const handleSubmit = async (e) => {
                   </a>
                   
                   <a
-                    href="mailto:smritikc588@gmail.com"
+                    href="https://tryhackme.com/p/smritikc1"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="flex items-center gap-3 px-4 py-3 rounded-lg hover:scale-105 transition-all duration-300 text-white"
+                    style={{
+                      background: 'rgba(10, 10, 10, 0.5)',
+                      border: '1px solid rgba(255, 255, 255, 0.1)'
+                    }}
+                    onMouseEnter={(e) => {
+                      e.currentTarget.style.background = 'rgba(0, 112, 243, 0.1)'
+                    }}
+                    onMouseLeave={(e) => {
+                      e.currentTarget.style.background = 'rgba(10, 10, 10, 0.5)'
+                    }}
+                  >
+                    <FaShieldAlt className="text-xl" />
+                    <span>TryHackMe</span>
+                  </a>
+
+                  <a
+                    href="mailto:smritikc588@gmail.com"
+                    className="flex items-center gap-3 px-4 py-3 rounded-lg hover:scale-105 transition-all duration-300 text-white col-span-2 justify-center"
                     style={{
                       background: 'rgba(10, 10, 10, 0.5)',
                       border: '1px solid rgba(255, 255, 255, 0.1)'
@@ -456,10 +477,10 @@ const handleSubmit = async (e) => {
               >
                 <div className="inline-flex items-center gap-2 mb-3">
                   <div className="size-3 bg-green-500 rounded-full animate-pulse"></div>
-                  <span className="font-semibold text-white">Available for Opportunities</span>
+                  <span className="font-semibold text-white">Freelance Available · Open to Opportunities</span>
                 </div>
                 <p className="text-light/70 text-sm">
-                  Open to internships, freelance projects, and full-time positions
+                  Open to freelance web projects, Next.js &amp; React contracts, and full-time developer roles
                 </p>
               </div>
             </div>
